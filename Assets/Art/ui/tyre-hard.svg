@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="80" height="80" viewBox="0 0 80 80">
+  <circle cx="40" cy="40" r="34" fill="#111111"/>
+  <circle cx="40" cy="40" r="26" fill="#E8E8E8"/>
+  <circle cx="40" cy="40" r="10" fill="#111111"/>
+  <text x="40" y="46" font-family="sans-serif" font-size="16" font-weight="bold" fill="#111111" text-anchor="middle">H</text>
+  <text x="40" y="76" font-family="sans-serif" font-size="10" fill="#222222" text-anchor="middle">HARD</text>
+</svg>

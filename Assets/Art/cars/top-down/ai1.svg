@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100" height="200" viewBox="0 0 100 200">
+  <!-- Placeholder top-down F1 car. Nose points up. Not a CAD model. -->
+  <rect x="8" y="30" width="18" height="34" rx="4" fill="#111111"/>
+  <rect x="74" y="30" width="18" height="34" rx="4" fill="#111111"/>
+  <rect x="8" y="140" width="18" height="34" rx="4" fill="#111111"/>
+  <rect x="74" y="140" width="18" height="34" rx="4" fill="#111111"/>
+  <rect x="18" y="8" width="64" height="14" rx="3" fill="#0057A8"/>
+  <polygon points="42,22 58,22 54,70 46,70" fill="#0057A8"/>
+  <rect x="38" y="70" width="24" height="52" rx="8" fill="#0057A8"/>
+  <ellipse cx="50" cy="96" rx="9" ry="12" fill="#111111"/>
+  <polygon points="38,122 62,122 58,168 42,168" fill="#0057A8"/>
+  <rect x="14" y="168" width="72" height="14" rx="3" fill="#0057A8"/>
+  <text x="50" y="196" font-family="sans-serif" font-size="10" fill="#222222" text-anchor="middle">AI1</text>
+</svg>
